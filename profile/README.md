@@ -13,10 +13,13 @@ The ports are by Shadow, made with each original author's permission. The origin
 | [CustomSkillsAPI](https://github.com/TownshipHarbor/CustomSkillsAPI) | [CGNik's original](https://github.com/CG-Nik/CustomSkillsAPI) | CustomSkillsAPI v5 |
 | [HandOnSideStructurePatch](https://github.com/TownshipHarbor/HandOnSideStructurePatch) | [CGNik's original](https://github.com/CG-Nik/HandOnSideStructurePatch) | nothing (player side only) |
 | [SyncLib](https://github.com/TownshipHarbor/SyncLib) | [MrDuckTheFifth's original](https://github.com/MrDuckTheFifth/SyncLib) | SyncLib 1.0.4 or 1.1.x |
-| [CustomRecipesAPI](https://github.com/TownshipHarbor/CustomRecipesAPI) | [CGNik's original](https://github.com/CG-Nik/CustomRecipesAPI) | CustomRecipesAPI v10 |
+| [CustomRecipesAPI](https://github.com/TownshipHarbor/CustomRecipesAPI) | [CGNik's original](https://github.com/CG-Nik/CustomRecipesAPI) | CustomRecipesAPI v13 |
 | [MetalHandleMoulds](https://github.com/TownshipHarbor/MetalHandleMoulds) | [CGNik's original](https://github.com/CG-Nik/MetalHandleMoulds) | MetalHandleMoulds v6 and CustomRecipesAPI v10 |
 | [DyeingAPI](https://github.com/TownshipHarbor/DyeingAPI) | [CGNik's original](https://github.com/CG-Nik/DyeingAPI) | DyeingAPI v8 and MateriaLib |
 | [CGNiksCustomMaterialVariants](https://github.com/TownshipHarbor/CGNiksCustomMaterialVariants) | [CGNik's original](https://github.com/CG-Nik/CGNiksCustomMaterialVariants) | CGNiksCustomMaterialVariants v7 with DyeingAPI v8, MaterialDistributionAPI v2, CustomDistributionAPI v3 and MateriaLib |
+| [CGNiksCustomResources](https://github.com/TownshipHarbor/CGNiksCustomResources) | [CGNik's original](https://github.com/CG-Nik/CGNiksCustomResources) | CGNiksCustomResources v2 with SyncLib, MateriaLib, CustomDistributionAPI v4 and CustomRecipesAPI v13 |
+| [TabletUILib](https://github.com/TownshipHarbor/TabletUILib) | [Smoothie's original](https://github.com/SmoothieBrain/TabletUILib) | TabletUILib 1.2.0 with TavernLib |
+| [UnstuckButton](https://github.com/TownshipHarbor/UnstuckButton) | [CGNik's original](https://github.com/CG-Nik/UnstuckButton) | UnstuckButton v3 with TabletUILib 1.2.0 and TavernLib |
 
 ## Install
 
