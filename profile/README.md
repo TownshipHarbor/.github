@@ -20,6 +20,7 @@ The ports are by Shadow, made with each original author's permission. The origin
 | [CGNiksCustomResources](https://github.com/TownshipHarbor/CGNiksCustomResources) | [CGNik's original](https://github.com/CG-Nik/CGNiksCustomResources) | CGNiksCustomResources v2 with SyncLib, MateriaLib, CustomDistributionAPI v4 and CustomRecipesAPI v13 |
 | [TabletUILib](https://github.com/TownshipHarbor/TabletUILib) | [Smoothie's original](https://github.com/SmoothieBrain/TabletUILib) | TabletUILib 1.2.0 with TavernLib |
 | [UnstuckButton](https://github.com/TownshipHarbor/UnstuckButton) | [CGNik's original](https://github.com/CG-Nik/UnstuckButton) | UnstuckButton v3 with TabletUILib 1.2.0 and TavernLib |
+| [Ambrosia](https://github.com/TownshipHarbor/Ambrosia) | [CGNik's original](https://github.com/CG-Nik/Ambrosia) | Ambrosia v7 with CookingLib 0.3.0 and FixtureLib 1.0.1 |
 
 ## Install
 
